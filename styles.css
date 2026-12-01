@@ -1,0 +1,62 @@
+body {
+    font-family: system-ui, sans-serif;
+    padding: 24px;
+    color:black;
+}
+
+body {
+    background-color: #F0141E;
+}
+
+h1 {
+ color: white;
+}
+
+h2 {
+ color: white;
+}
+
+li {
+    font-weight: bold;
+    font-style: italic;
+}
+
+img {
+ border: 5px solid darkred;
+}
+
+ul {
+ color: white;
+}
+
+p {
+ color: white;
+}
+
+ol {
+ color: white;
+}
+
+h1 {
+  font-family: impact, sans-serif;
+  letter-spacing: 1px;
+  font-weight: 20;
+}
+
+p {
+    font-family:"segoe print", sans-serif;
+    font-weight: 800;
+}
+
+.my-link {
+    color: white;
+}
+
+section {
+    margin: 20px 0;
+    padding: 15px;
+}
+
+img {
+    margin: 10px 30px;
+}
